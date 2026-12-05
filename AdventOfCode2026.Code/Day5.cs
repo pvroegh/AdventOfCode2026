@@ -1,5 +1,4 @@
 using Microsoft.VisualBasic;
-using System.Diagnostics;
 using System.Text.RegularExpressions;
 
 namespace AdventOfCode2026.Code;

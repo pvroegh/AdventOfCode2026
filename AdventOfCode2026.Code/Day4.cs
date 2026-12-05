@@ -1,7 +1,3 @@
-using System.Diagnostics;
-using System.Security.Cryptography.X509Certificates;
-using System.Text.RegularExpressions;
-
 namespace AdventOfCode2026.Code;
 
 public class Day4(string? filename = null) : BaseDay(filename)
