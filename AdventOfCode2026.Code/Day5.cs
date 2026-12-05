@@ -66,6 +66,7 @@ public class Day5(string? filename = null) : BaseDay(filename)
     public override string Solution2()
     {
         var availableButtons = Input[0].Split(' ');
+        var allCombinations = new List<List<string>>();
 
         var queue = new Queue<int>();
         queue.Enqueue(0);
