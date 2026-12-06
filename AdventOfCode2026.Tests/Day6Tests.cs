@@ -8,13 +8,12 @@ public class Day6Tests
     public void Day6_Solution1()
     {
         var day = new Day6("Day6Test");
-        Assert.Equal("", day.Solution1());
+        Assert.Equal("6", day.Solution1());
     }
 
     [Fact]
     public void Day6_Solution2()
     {
-        var day = new Day6("Day6Test");
-        Assert.Equal("", day.Solution2());
+        Assert.Fail("Not implemented");
     }
 }
