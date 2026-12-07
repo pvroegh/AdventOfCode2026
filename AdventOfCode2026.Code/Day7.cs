@@ -21,10 +21,14 @@ public class Day7(string? filename = null) : BaseDay(filename)
         var nodes = Input.Select(x => new Node(x)).ToList();
         UpdateNodes(nodes);
 
-        // TODO: reconstruct missing nodes by inferring them.
-        var shovelCoords = GetCoordinates("X", nodes); // Now fails because nodes are missing
+        var allChildren = nodes.SelectMany(x => x.Children);
+        var nonExisting = allChildren.Where(x => nodes.All(y => y.Location != x.Location)).ToList();
 
-        return $"{shovelCoords.X},{shovelCoords.Y}";
+        
+        // TODO: reconstruct missing nodes by inferring them.
+        var xCoords = GetCoordinates("X", nodes); // Now fails because nodes are missing
+
+        return $"{xCoords.X},{xCoords.Y}";
     }
 
     private void UpdateNodes(List<Node> nodes)
@@ -116,7 +120,7 @@ class Node
     public Coordinate? Coordinates { get; set; } = null;
     public Coordinate Offset { get; set; } = new(0, 0);
     public Operation Operation { get; set; }
-    public List<Node> Children { get; set; }
+    public List<Node> Children { get; set; } = [];
 }
 
 enum Operation

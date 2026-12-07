@@ -14,6 +14,7 @@ public class Day7Tests
     [Fact]
     public void Day7_Solution2()
     {
-        Assert.Fail("Not implemented");
+        var day = new Day7("Day7Test2");
+        Assert.Equal("1,1", day.Solution2());
     }
 }
